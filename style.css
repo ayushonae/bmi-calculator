@@ -1,0 +1,74 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+.container {
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body {
+  background-color: bisque;
+}
+.container {
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  text-align: center;
+  margin: auto;
+}
+
+.boxes {
+  display: flex;
+  gap: 10px;
+
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+#red {
+  background-color: red;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#green {
+  background-color: green;
+}
+
+#yellow {
+  background-color: yellow;
+}
+
+#meme-btn {
+  display: none;
+}
